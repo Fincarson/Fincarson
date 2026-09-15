@@ -1,59 +1,58 @@
-# 👋 Welcome!
-<p>
-  <img alt="GIF" width="60" src="assets/gif/Waving_Neuro.gif"/>
-  &nbsp;
-  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=4000&pause=1000&color=A0A0A0&center=false&vCenter=true&width=400&lines=Hellooo!!;Fancy+seeing+you+here!"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:2563eb,100:38bdf8&height=200&section=header&text=Fincarson&fontSize=44&fontColor=ffffff&fontAlignY=32&desc=Student&descAlignY=52&descSize=20&animation=twinkling"/>
+
+<p align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=650&lines=Hellooo!!;Fancy+seeing+you+here!" alt="Typing SVG" /></a>
 </p>
 
-🎓 **Bachelor Student @[National Tsing Hua University](https://www.nthu.edu.tw/)** <br>
-💡 **Major:** Computer Science <br>
-🔍 **Interests:** Artificial Intelligence · Machine Learning · IoT · Game Development <br>
-<br>
+<p align="center">
+<img src="assets/gif/Waving_Neuro.gif" width="120" alt="Waving"/>
+</p>
 
-# 🧰 Tech Stack
-[![Python](https://skillicons.dev/icons?i=py)](https://www.python.org/)
-[![C](https://skillicons.dev/icons?i=c)](https://en.cppreference.com/w/c)
-[![C++](https://skillicons.dev/icons?i=cpp)](https://isocpp.org/)
-[![C#](https://skillicons.dev/icons?i=cs)](https://learn.microsoft.com/dotnet/csharp/)
-[![Dart](https://skillicons.dev/icons?i=dart)](https://dart.dev/)
-[![Verilog](assets/icons/verilog.svg)](https://en.wikipedia.org/wiki/Verilog)
-[![MATLAB](https://skillicons.dev/icons?i=matlab)](https://www.mathworks.com/products/matlab.html) <br>
-[![Flutter](https://skillicons.dev/icons?i=flutter)](https://flutter.dev/)
-[![Arduino](https://skillicons.dev/icons?i=arduino)](https://www.arduino.cc/)
-[![FPGA](assets/icons/fpga.svg)](https://en.wikipedia.org/wiki/Field-programmable_gate_array)
-[![Vivado](assets/icons/vivado.svg)](https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vivado.html)
-[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
-[![GitLab](https://skillicons.dev/icons?i=gitlab)](https://gitlab.com/)
-[![Windows Terminal](assets/icons/windows-terminal.svg)](https://learn.microsoft.com/windows/terminal/)
-[![CLI](assets/icons/cli.svg)](https://www.gnu.org/software/bash/)
-[![Linux](https://skillicons.dev/icons?i=linux)](https://www.kernel.org/)
-[![Unity](https://skillicons.dev/icons?i=unity)](https://unity.com/)
-[![VS Code](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/)
-[![CLion](https://skillicons.dev/icons?i=clion)](https://www.jetbrains.com/clion/)
-[![Android Studio](https://skillicons.dev/icons?i=androidstudio)](https://developer.android.com/studio)
-[![Figma](https://skillicons.dev/icons?i=figma)](https://www.figma.com/)
-[![Canva](assets/icons/canva.svg)](https://www.canva.com/)
-[![Notion](https://skillicons.dev/icons?i=notion)](https://www.notion.so/) <br>
-[![ChatGPT](assets/icons/chatgpt.svg)](https://chatgpt.com/)
-[![Google Gemini](assets/icons/gemini.svg)](https://gemini.google.com/)
-[![DeepSeek](assets/icons/deepseek.svg)](https://www.deepseek.com/) <br>
-<br>
+<br/>
 
+<h2>👋 About Me</h2>
 
-# 🧩 Online Judges
-[![LeetCode](assets/icons/leetcode.svg)](https://leetcode.com/u/obcOxYQhBf/)
-[![GeeksforGeeks](assets/icons/geeksforgeeks.svg)](https://www.geeksforgeeks.org/profile/fincarson)
-[![NTHU Online Judge](assets/icons/nthu.svg)](https://acm.cs.nthu.edu.tw/)
-[![TLX Toki](assets/icons/toki.svg)](https://tlx.toki.id/profiles/Fincarson) <br>
-<br>
+Computer Science undergraduate who likes AI and everything about networks, and security.
 
+- 🎓 Studying **Computer Science** @ **[National Tsing Hua University](https://www.nthu.edu.tw/)**
+- 🔭 Into **Artificial Intelligence · Network Engineering · Security & Cybersecurity**
+- 🌱 Currently building my career
 
-# 🤝 Socials
-[![X](assets/icons/x.svg)](https://x.com/Fincarsons)
-[![Facebook](assets/icons/facebook.svg)](https://www.facebook.com/Fincarsonss)
-[![Instagram](assets/icons/instagram.svg)](https://www.instagram.com/huang.fen_/)
-[![Reddit](assets/icons/reddit.svg)](https://www.reddit.com/user/Fincarsonss/)
-[![Stack Overflow](assets/icons/stackoverflow.svg)](https://meta.stackexchange.com/users/1880835/vincent)
-[![YouTube](assets/icons/youtube.svg)](https://www.youtube.com/@Fincarsonss)
-[![LinkedIn](assets/icons/linkedin.svg)](https://www.linkedin.com/in/vincent-jefferson-55b831293/) <br>
-<br>
+<br/>
+
+<h2 align="center">🛠️ Languages & Tools</h2>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=py,c,cpp,cs,dart,flutter,arduino,matlab,git,gitlab,linux,bash,vscode,clion,androidstudio,unity,figma,notion&perline=10" alt="Tech Stack"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Verilog-1f6feb?style=flat-square"/> <img src="https://img.shields.io/badge/FPGA-6E40C9?style=flat-square"/> <img src="https://img.shields.io/badge/Vivado-EE1C25?style=flat-square"/> <img src="https://img.shields.io/badge/Windows%20Terminal-4D4D4D?style=flat-square"/> <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square"/> <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=flat-square"/> <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/> <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square&logo=deepseek&logoColor=white"/> <img src="https://img.shields.io/badge/Anthropic%20Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
+</p>
+
+<br/>
+
+<h2 align="center">🤝 Connect With Me</h2>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/vincent-jefferson-55b831293/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+<a href="https://x.com/Fincarsons" target="_blank"><img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X"/></a>&nbsp;
+<a href="https://www.instagram.com/huang.fen_/" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>&nbsp;
+<a href="https://www.facebook.com/Fincarsonss" target="_blank"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>&nbsp;
+<a href="https://www.reddit.com/user/Fincarsonss/" target="_blank"><img src="https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit"/></a>&nbsp;
+<a href="https://www.youtube.com/@Fincarsonss" target="_blank"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>&nbsp;
+<a href="https://meta.stackexchange.com/users/1880835/vincent" target="_blank"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
+</p>
+
+<p align="center">
+<a href="https://leetcode.com/u/obcOxYQhBf/" target="_blank"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>&nbsp;
+<a href="https://www.geeksforgeeks.org/profile/fincarson" target="_blank"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>&nbsp;
+<a href="https://acm.cs.nthu.edu.tw/" target="_blank"><img src="https://img.shields.io/badge/NTHU%20Online%20Judge-1f6feb?style=for-the-badge" alt="NTHU Online Judge"/></a>&nbsp;
+<a href="https://tlx.toki.id/profiles/Fincarson" target="_blank"><img src="https://img.shields.io/badge/TLX%20TOKI-0ea5e9?style=for-the-badge" alt="TLX Toki"/></a>
+</p>
+
+<br/>
+
+<p align="center"><i>"Fortune favors the bold"</i></p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,50:2563eb,100:38bdf8&height=100&section=footer"/>
