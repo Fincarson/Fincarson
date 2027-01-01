@@ -4,13 +4,9 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&random=false&width=650&lines=Hellooo!!;Fancy+seeing+you+here!" alt="Typing SVG" /></a>
 </p>
 
-<p align="center">
-<img src="assets/gif/Waving_Neuro.gif" width="120" alt="Waving"/>
-</p>
-
 <br/>
 
-<h2>👋 About Me</h2>
+<h2><img src="assets/gif/Waving_Neuro.gif" height="36" align="absmiddle" alt="👋"> About Me</h2>
 
 Computer Science undergraduate who likes AI and everything about networks, and security.
 
